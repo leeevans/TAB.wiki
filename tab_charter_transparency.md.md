@@ -26,4 +26,4 @@ Transparency is a core principle of the Technical Advisory Board (TAB). It is es
 - **Regular Communication Channels:** Utilizing various communication channels effectively to reach the community, such as forums, newsletters, or community calls.
 - **Responsiveness:** Maintaining a culture of responsiveness to queries and concerns raised by community members.
 
-The TAB's dedication to transparency is pivotal in building and maintaining trust, promoting community involvement, and providing effective support for OHDSI open source projects.
+The TAB's dedication to transparency is important in building and maintaining trust, promoting community involvement, and providing effective support for OHDSI open source projects.
