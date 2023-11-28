@@ -3,5 +3,5 @@
 - [Decisions Made](wiki/Decisions-Made)
 - [Meeting Summaries](wiki/Meeting-Summaries)
 - [Technical Artifacts](wiki/Technical-Artifacts)
-- [TAB Charter](wiki/tab_charter.md)
+- [TAB Charter](tab_charter.md)
 
