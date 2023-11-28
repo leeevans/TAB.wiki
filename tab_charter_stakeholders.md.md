@@ -12,7 +12,7 @@ The Technical Advisory Board (TAB) interacts with and serves a diverse group of 
 
 The TAB ensures that the needs and perspectives of these stakeholders are considered in decision-making processes. This includes:
 
-- Gathering and addressing feedback from the user community.
+- Gathering and addressing feedback from the OHDSI user community.
 - Collaborating with partners and sponsors to align project goals with broader industry and academic standards.
 - Engaging in transparent communication to keep stakeholders informed about project developments and decisions.
 
