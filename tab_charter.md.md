@@ -6,7 +6,7 @@ This page introduces the OHDSI Technical Advisory Board Charter (TAB), a documen
 - [Mission](tab_mission.md)
 - [Responsibilities](tab_charter_responsibilities.md)
 - [Deliverables](tab_charter_deliverables.md)
-- [Stakeholders](wiki/TAB-Charter-Stakeholders)
+- [Stakeholders](tab_charter_stakeholders.md)
 - [Member Qualifications](wiki/TAB-Charter-Member-Qualifications)
 - [Meeting Frequency](wiki/TAB-Charter-Meeting-Frequency)
 - [Member Selection Process](wiki/TAB-Charter-Member-Selection)
