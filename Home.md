@@ -13,7 +13,7 @@ This wiki is structured to provide easy access to all key information about the 
 - **[Decisions Made](tab_decisions_made.md):** Technical decisions made by the TAB.
 - **[Meeting Summaries](tab_meeting_summaries.md):** Summaries of TAB meetings.
 - **[Technical Artifacts](tab_technical_artifacts):** Documentation of technical standards, guidelines, and other significant work products.
-- **[TAB Charter](wiki/TAB-Charter):** Detailed information about the TAB's mission, responsibilities, and operating principles.
+- **[TAB Charter](tab_charter.md):** Detailed information about the TAB's mission, responsibilities, and operating principles.
 
 The TAB is committed to:
 
