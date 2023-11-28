@@ -24,6 +24,6 @@ The mentorship program within the TAB is focused on:
 ## Benefits of Mentorship
 
 - **Collaborative Culture:** The program promotes a supportive and collaborative culture within the TAB and the broader OHDSI community.
-- **Continuous Board Development:** It ensures a consistent influx of skilled, knowledgeable, and prepared members into the TAB, enhancing the board's overall effectiveness.
+- **TAB Growth:** It ensures a consistent influx of skilled, knowledgeable, and prepared members into the TAB, enhancing the board's overall effectiveness.
 
 The TAB’s dedication to mentorship not only facilitates the effective functioning of the board but also ensures the ongoing development of its members and the broader OHDSI community, including the nurturing of future leaders from the OHDSI Khieron group.
