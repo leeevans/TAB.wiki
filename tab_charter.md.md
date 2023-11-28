@@ -14,7 +14,7 @@ This page introduces the OHDSI Technical Advisory Board Charter (TAB), a documen
 - [Establishing Task Forces](tab_charter_establish_task_forces.md)
 - [Member Mentorship](tab_charter_member_mentorship.md)
 - [Budget and Resources](tab_charter_budget_and_resources.md)
-- [Transparency](wiki/TAB-Charter-Transparency)
+- [Transparency](tab_charter_transparency.md)
 - [Decision Making & Conflict Resolution](wiki/TAB-Charter-Decision-Making)
 
 Each of these sections provides detailed insights into the functioning and governance of the OHDSI TAB.
