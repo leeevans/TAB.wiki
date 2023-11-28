@@ -1,6 +1,6 @@
 # TAB Charter - Meeting Frequency
 
-Regular meetings are an essential aspect of the Technical Advisory Board's (TAB) operations, facilitating consistent engagement, timely decision-making, and effective communication among members. The frequency and scheduling of these meetings are structured to maximize efficiency and participation.
+Regular meetings are an essential aspect of the Technical Advisory Board's (TAB) operations, facilitating consistent engagement, timely decision-making, and effective communication among members. The TAB MS Teams monthly call is scheduled on the first Friday of the month.
 
 ## Scheduled Meetings
 
