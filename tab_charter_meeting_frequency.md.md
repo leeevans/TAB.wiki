@@ -10,7 +10,7 @@ The TAB adheres to the following meeting schedule:
   - **Purpose:** These meetings provide a platform for decision making, technical discussions and tracking progress on ongoing projects, upcoming initiatives, technical challenges, and other relevant topics.
   - **Preparation:** Prior to each meeting, an agenda is circulated to allow members to prepare and contribute effectively.
 
-- **Alignment with OHDSI Khieron Calls:** The TAB meetings are aligned with the monthly OHDSI Khieron calls, ensuring synchronization with broader OHDSI community activities and discussions.
+- **Alignment with OHDSI Khieron Calls:** The TAB meetings are aligned with the monthly OHDSI Khieron calls, ensuring synchronization with broader OHDSI community open source activities and discussions.
 
 ## Importance of Regular Meetings
 
