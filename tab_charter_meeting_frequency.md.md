@@ -14,8 +14,8 @@ The TAB adheres to the following meeting schedule:
 
 ## Importance of Regular Meetings
 
-- **Collaboration and Transparency:** Regular meetings foster a culture of collaboration and transparency within the TAB, allowing for open discussions and collective decision-making.
-- **Progress Tracking:** They serve as an opportunity or discussion, decision making, and to track the progress of various initiatives and address any challenges or obstacles encountered.
+- **Collaboration and Transparency:** Regular meetings foster a culture of collaboration and transparency within the TAB, allowing for open decision making, discussions and collective decision-making.
+- **Progress Tracking:** They serve as an opportunity to track the progress of various initiatives and address any challenges or obstacles encountered.
 
 ## Participation
 
