@@ -4,7 +4,7 @@ The Technical Advisory Board (TAB) has the following responsibilities, to ensure
 
 ## Key Responsibilities
 
-- **Community Growth:** Growing and maintaining a diverse, thriving OHDSI contributor community.
+- **Community Growth:** Growing and maintaining a diverse, thriving OHDSI open source contributor community.
 - **Release Coordination:** Coordinating software releases into a stable 6-month delivery schedule.
 - **Centralized Testing:** Coordinating a centralized infrastructure for testing, ensuring the reliability and quality of software.
 - **Standard Specification Development:** Developing, promoting, and maintaining OHDSI standard specifications to uphold high standards in software quality.
