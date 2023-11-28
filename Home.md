@@ -10,9 +10,10 @@ The OHDSI Technical Advisory Board is focused on guiding and supporting the tech
 
 This wiki is structured to provide easy access to all key information about the TAB:
 
+- **[Decisions Made](tab_decisions_made.md):** Technical decisions made by the TAB.
+- **[Meeting Summaries](tab_meeting_summaries.md):** Summaries of TAB meetings.
+- **[Technical Artifacts](tab_technical_artifacts):** Documentation of technical standards, guidelines, and other significant work products.
 - **[TAB Charter](wiki/TAB-Charter):** Detailed information about the TAB's mission, responsibilities, and operating principles.
-- **[Meeting Summaries](wiki/TAB-Meeting-Summaries):** Summaries of TAB meetings.
-- **[Technical Artifacts](wiki/TAB-Technical-Artifacts):** Documentation of technical standards, guidelines, and other significant work products.
 
 The TAB is committed to:
 
