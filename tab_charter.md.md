@@ -3,7 +3,7 @@
 This page introduces the OHDSI Technical Advisory Board Charter (TAB), a document that serves as the guiding principles of the TAB. It outlines the TAB's mission, responsibilities, deliverables, and more, providing guidance for the board's operations and a clear framework for its decision-making processes.
 
 ## Contents
-- [Mission](wiki/tab_charter.md)
+- [Mission](wiki/tab_mission.md)
 - [Responsibilities](wiki/TAB-Charter-Responsibilities)
 - [Deliverables](wiki/TAB-Charter-Deliverables)
 - [Stakeholders](wiki/TAB-Charter-Stakeholders)
