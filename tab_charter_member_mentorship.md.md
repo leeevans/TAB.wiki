@@ -19,7 +19,7 @@ The mentorship program within the TAB is focused on:
 
 - **Identifying Potential Leaders:** Actively identifying individuals in the OHDSI Khieron group who show leadership potential and interest in contributing to the TAB.
 - **Structured Mentorship:** Offering structured mentorship to these individuals, preparing them for potential future roles within the TAB.
-- **Encouraging Active Participation:** Encouraging these individuals to participate actively in OHDSI initiatives, providing them with opportunities to demonstrate and enhance their skills.
+- **Encouraging Active Participation:** Encouraging these individuals to participate actively in OHDSI initiatives, including taskforces, providing them with opportunities to demonstrate and enhance their skills.
 
 ## Benefits of Mentorship
 
