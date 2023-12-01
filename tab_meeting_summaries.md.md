@@ -8,7 +8,7 @@ Welcome to the Technical Advisory Board (TAB) Meeting Summaries.
 
 ### Meeting Date: May 5th
 
-Topic: Welcome to the OHDSI TAB! - Technical Advisory Board (TAB) member introductions, and TAB logistics (agree on regular meeting time) 
+Topic: Welcome to the OHDSI TAB! - Technical Advisory Board (TAB) member introductions, and TAB communication schedule 
 
 Presenter: Lee Evans
 
