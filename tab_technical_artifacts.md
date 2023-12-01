@@ -19,6 +19,7 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 - [Atlas Setup](https://github.com/OHDSI/Atlas/wiki/Atlas-Setup-Guide)
 - [Atlas WebAPI Installation](https://github.com/OHDSI/WebAPI/wiki/WebAPI-Installation-Guide)
 - [Broadsea 3.0 Installation](https://ohdsi.github.io/Broadsea/)
+- [Perseus Installation](https://github.com/OHDSI/Perseus#getting-started)
 
 ## Other Technical Work Products
 This section includes other significant work products like whitepapers, research documents, or technical reports
