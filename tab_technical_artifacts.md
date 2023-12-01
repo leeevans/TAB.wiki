@@ -27,6 +27,15 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 
 - [Synthetic Data Files](https://github.com/OHDSI/EunomiaDatasets/tree/main/datasets)
 
+## OHDSI Phenotype Library
+
+- [Phenotype Library](https://atlas-phenotype.ohdsi.org/#/home)
+
+## OHDSI Study Results - Shiny Applications
+
+- [data.ohdsi.org](https://data.ohdsi.org/)
+- [results.ohdsi.org](https://results.ohdsi.org/)
+
 ## OHDSI Software Demonstration Websites
 
 - [Atlas](https://atlas-demo.ohdsi.org/)
