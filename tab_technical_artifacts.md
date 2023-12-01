@@ -23,7 +23,7 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 - [Broadsea 3.0 Installation](https://ohdsi.github.io/Broadsea/)
 - [Perseus - Getting Started](https://github.com/OHDSI/Perseus#getting-started)
 
-## Synthetic Datasets in OMOP CDM format
+## Synthetic Datasets In OMOP CDM Format
 
 - [Synthetic Data Files](https://github.com/OHDSI/EunomiaDatasets/tree/main/datasets)
 
