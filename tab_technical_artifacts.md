@@ -16,8 +16,8 @@ Technical Standards define the mandatory technical specifications or criteria to
 ## Guidelines
 Guidelines provide advice on best practices and approaches to be followed, aiming to achieve efficiency, quality, and uniformity in various processes.
 
-- [Atlas Setup Guide](https://github.com/OHDSI/Atlas/wiki/Atlas-Setup-Guide)
-- [Atlas WebAPI Setup Guide](https://github.com/OHDSI/WebAPI/wiki)
+- [Atlas Setup](https://github.com/OHDSI/Atlas/wiki/Atlas-Setup-Guide)
+- [Atlas WebAPI Installation](https://github.com/OHDSI/WebAPI/wiki/WebAPI-Installation-Guide)
 
 ## Other Technical Work Products
 This section includes other significant work products like whitepapers, research documents, or technical reports
