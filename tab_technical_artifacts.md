@@ -5,11 +5,13 @@ Welcome to the Technical Artifacts Index. This is a central OHDSI index for key 
 ## Technical Standards
 Technical Standards define the mandatory technical specifications or criteria to be used consistently as rules, guidelines, or definitions.
 
-- [Common Data Model](https://ohdsi.github.io/CommonDataModel/)
+- [OMOP Common Data Model](https://ohdsi.github.io/CommonDataModel/)
+- [OHDSI Atlas WebAPI - API Specification](http://webapidoc.ohdsi.org/)
 
 ## Open Source Software Roadmaps
 
-- [Roadmap 1: Title](Link_to_Roadmap_1)
+- [Atlas WebAPI](https://github.com/OHDSI/WebAPI/wiki/Roadmap)
+- [HADES Development](https://ohdsi.github.io/Hades/developmentRoadmap.html)
 
 ## Guidelines
 Guidelines provide advice on best practices and approaches to be followed, aiming to achieve efficiency, quality, and uniformity in various processes.
