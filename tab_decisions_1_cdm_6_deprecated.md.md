@@ -3,7 +3,7 @@
 ## Decision 1
 
 ### Date
-`2023-07-01`
+`2023-06-02`
 
 ### Decision Title
 `OMOP Common Data Model (CDM) version 6.0 deprecated`
