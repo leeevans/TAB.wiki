@@ -1,0 +1,24 @@
+# Technical Artifacts Index
+
+Welcome to the Technical Artifacts Index. This is a central OHDSI index for key technical documents, including Standards, Guidelines, and other significant work products developed by the OHDSI community. This resource is intended to provide quick and easy access to these important documents for reference and use. It will link directly to the source document and not duplicate any existing info.
+
+## Technical Standards
+Technical Standards define the mandatory technical specifications or criteria to be used consistently as rules, guidelines, or definitions.
+
+- [Technical Standard 1: Title](Link_to_Technical_Standard_1)
+
+## Open Source Software Roadmaps
+
+- [Roadmap 1: Title](Link_to_Roadmap_1)
+
+## Guidelines
+Guidelines provide advice on best practices and approaches to be followed, aiming to achieve efficiency, quality, and uniformity in various processes.
+
+- [Guideline 1: Title](Link_to_Guideline_1)
+
+## Other Work Products
+This section includes other significant work products like whitepapers, research documents, or technical reports that are integral to our work.
+
+- [Work Product 1: Title](Link_to_Work_Product_1)
+
+---
