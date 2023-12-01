@@ -5,7 +5,7 @@ Welcome to the Technical Artifacts Index. This is a central OHDSI index for key 
 ## Technical Standards
 Technical Standards define the mandatory technical specifications or criteria to be used consistently as rules, guidelines, or definitions.
 
-- [Technical Standard 1: Title](Link_to_Technical_Standard_1)
+- [Common Data Model](https://ohdsi.github.io/CommonDataModel/)
 
 ## Open Source Software Roadmaps
 
