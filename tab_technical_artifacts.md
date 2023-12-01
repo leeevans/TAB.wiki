@@ -23,7 +23,7 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 
 ## Synthetic Datasets
 
-- [Eunomia Datasets](https://github.com/OHDSI/EunomiaDatasets/tree/main/datasets)
+- [Synthetic Datasets - csv files](https://github.com/OHDSI/EunomiaDatasets/tree/main/datasets)
 
 ## Other Technical Work Products
 This section includes other significant work products like whitepapers, research documents, or technical reports
