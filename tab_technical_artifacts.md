@@ -10,7 +10,8 @@ Technical Standards define the mandatory technical specifications or criteria to
 
 ## Open Source Software Roadmaps
 
-- [Atlas WebAPI - Atlas REST Web Services](https://github.com/OHDSI/WebAPI/wiki/Roadmap)
+- [Atlas - cohort designer](https://github.com/OHDSI/Atlas)
+- [WebAPI - OHDSI REST Web Services](https://github.com/OHDSI/WebAPI/wiki/Roadmap)
 - [HADES Development - R Packages](https://ohdsi.github.io/Hades/developmentRoadmap.html)
 - [Broadsea - OHDSI Software container based deployment](https://ohdsi.github.io/Broadsea/)
 
