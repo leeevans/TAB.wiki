@@ -22,4 +22,4 @@ The OHDSI community should deploy CDM version 5.x as the official supported vers
 Some of the ideas from the deprecated version 6.0 may eventually be incorporated into CDM version 5.x, as determined by the OHDSI OMOP CDM working group.
 
 ### Supporting Documents
-Links to any supporting documents or relevant discussions.
+[OMOP Common Data Model wiki](https://ohdsi.github.io/CommonDataModel/)
