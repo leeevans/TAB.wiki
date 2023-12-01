@@ -33,7 +33,7 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 
 ## OHDSI Software Preview Websites
 
-- [Atlas preview](atlas-preview.ohdsi.org:9090/atlas/#/home)
+- [Atlas preview](http://atlas-preview.ohdsi.org:9090/atlas/#/home)
 - [Hades preview](http://hades-preview.ohdsi.org:8787/)
 
 
