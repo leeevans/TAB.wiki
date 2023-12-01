@@ -16,10 +16,11 @@ Technical Standards define the mandatory technical specifications or criteria to
 ## Guidelines
 Guidelines provide advice on best practices and approaches to be followed, aiming to achieve efficiency, quality, and uniformity in various processes.
 
-- [Guideline 1: Title](Link_to_Guideline_1)
+- [Atlas Setup Guide](https://github.com/OHDSI/Atlas/wiki/Atlas-Setup-Guide)
+- 
 
-## Other Work Products
-This section includes other significant work products like whitepapers, research documents, or technical reports that are integral to our work.
+## Other Technical Work Products
+This section includes other significant work products like whitepapers, research documents, or technical reports
 
 - [Work Product 1: Title](Link_to_Work_Product_1)
 
