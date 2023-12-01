@@ -23,6 +23,4 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 ## Other Technical Work Products
 This section includes other significant work products like whitepapers, research documents, or technical reports
 
-- [Work Product 1: Title](Link_to_Work_Product_1)
-
 ---
