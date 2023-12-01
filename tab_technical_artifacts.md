@@ -27,11 +27,11 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 
 - [Synthetic Data Files](https://github.com/OHDSI/EunomiaDatasets/tree/main/datasets)
 
-## OHDSI Software demonstration web sites
+## OHDSI Software Demonstration Websites
 
 - [Atlas](https://atlas-demo.ohdsi.org/)
 
-## OHDSI Software preview websites
+## OHDSI Software Preview Websites
 
 - [Atlas preview](atlas-preview.ohdsi.org:9090/atlas/#/home)
 - [Hades preview](http://hades-preview.ohdsi.org:8787/)
