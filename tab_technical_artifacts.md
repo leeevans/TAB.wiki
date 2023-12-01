@@ -7,6 +7,7 @@ Technical Standards define the mandatory technical specifications or criteria to
 
 - [OMOP Common Data Model](https://ohdsi.github.io/CommonDataModel/)
 - [OHDSI Atlas WebAPI - API Specification](http://webapidoc.ohdsi.org/)
+- [CIRCE - OMOP CDM Query Software Library](https://github.com/OHDSI/circe-be)
 
 ## Open Source Software Roadmaps
 
