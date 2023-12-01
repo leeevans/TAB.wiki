@@ -27,6 +27,16 @@ Guidelines provide advice on best practices and approaches to be followed, aimin
 
 - [Synthetic Data Files](https://github.com/OHDSI/EunomiaDatasets/tree/main/datasets)
 
+## OHDSI Software demonstration web sites
+
+- [Atlas](https://atlas-demo.ohdsi.org/)
+
+## OHDSI Software preview websites
+
+- [Atlas preview](atlas-preview.ohdsi.org:9090/atlas/#/home)
+- [Hades preview](http://hades-preview.ohdsi.org:8787/)
+
+
 ## Other Technical Work Products
 This section includes other significant work products like whitepapers, research documents, or technical reports
 
